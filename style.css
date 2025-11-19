@@ -1,0 +1,962 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Vollkorn:ital,wght@0,400..900;1,400..900&family=Yeseva+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Varela+Round&family=Vollkorn:ital,wght@0,400..900;1,400..900&family=Yeseva+One&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    /*DESIGN SYSTEM VARIABLES*/
+    /* Color Palette */
+    --bgColor: #f0f2f5;
+    --primaryColor: #7ea8be;
+    --darkPrimaryColor: #010e15;
+    --secondaryColor: #c2948a;
+    --darkSecondaryColor: #0f0300;
+    --bodyTextColor: #4a4a4a;
+    --headingTextColor: #111111;
+    --primaryButtonColor: #28536b;
+    --onPrimaryButtonColor: #f3f3f3;
+    --secondaryButtonColor: #b56c5c;
+    --onSecondaryButtonColor: #190602;
+    --borderColor: #bbb193;
+    --neutralColor: #ffffff;
+    --surfaceColor: #f6f0ed;
+
+    /* Typography */
+    --textColor: #333;
+    --fontFamily: "Yeseva One", serif;
+    --secondaryFontFamily: "Varela Round", sans-serif;
+    --fontSize-small: .875rem;
+    --fontSize-medium: 1rem;
+    --fontSize-large: 1.25rem;
+    --fontSize-xl: 1.5rem;
+    --fontSize-xxl: 2rem;
+    --fontSize-heading: 2.5rem;
+    --lineHeight-medium: 1.5rem;
+    --lineHeight-big: 2rem;
+    --lineHeight-large: 2.5rem;
+    --lineHeight-xlarge: 2.75rem;
+    --lineHeight-xxlarge: 3rem;
+    --letterSpacing-small: -1px;
+    --letterSpacing-medium: -0.85px;
+    --letterSpacing-normal: -0.5px;
+    --letterSpacing-large: -0.25px;
+    --letterSpacing-xl: 0px;
+    --fontweight-thin: 100;
+    --fontWeight-extraLight: 200;
+    --fontWeight-light: 300;
+    --fontWeight-regular: 400;
+    --fontWeight-medium: 500;
+    --fontWeight-semiBold: 600;
+    --fontWeight-bold: 700;
+    --fontWeight-extraBold: 800;
+    --fontWeight-black: 900;
+
+    /* Spacing */
+    --space1: 0.25rem;
+    --space2: 0.5rem;
+    --space3: 1rem;
+    --space4: 1.5rem;
+    --space5: 2rem;
+    --space6: 4rem;
+    --space7: 6rem;
+    --space8: 8rem;
+    --space9: 10rem;
+    --space10: 12rem;
+    --space11: 14rem;
+    --space12: 16rem;
+    --space13: 18rem;
+    --space14: 20rem;
+    --space15: 24rem;
+    --space16: 30rem;
+    --space17: 36rem;
+
+    /* Radius */
+    --borderRadius-small: 0.25rem;
+    --borderRadius-medium: 0.5rem;
+    --borderRadius-large: 1rem;
+    --borderRadius-full: 9999px;
+}
+
+.main-container{ 
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-body-container{ 
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    row-gap: var(--space5);
+}
+
+.top-nav-bar-container{
+    width: 92%;
+    height: auto;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding: 0 var(--space13);
+}
+
+.top-nav-bar{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space5) var(--space6);
+    background-color: #212121;
+    margin-top: var(--space5);
+    border-radius: var(--borderRadius-full);
+}
+
+.logo{
+    width: fit-content;
+    height: auto;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space1);
+}
+
+.logo i{
+    font-size: var(--fontSize-xl);
+    color: var(--neutralColor);
+}
+
+.logo h3{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-regular);
+    color: var(--neutralColor);
+}
+
+.nav-links{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--space4);
+}
+
+.nav-links a{
+    text-decoration: none;
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-medium);
+    color: var(--neutralColor);
+}
+
+.booking-section{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    row-gap: var(--space5);
+    padding: var(--space5) var(--space10);
+    background-color: var(--surfaceColor);
+}
+
+.booking{ 
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    row-gap: var(--space3);
+}
+
+.booking-options-container{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space5);
+}
+
+.booking-holidays-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space5);
+}
+
+.holidays-container{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space3);
+    padding: var(--space3) var(--space4);
+    border-radius: var(--borderRadius-large);
+    background-color: var(--secondaryButtonColor);
+    cursor: pointer;
+}
+
+.holidays-container i{
+    font-size: var(--fontSize-large);
+    color: var(--neutralColor);
+}
+
+.holidays-container p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-medium);
+    color: var(--neutralColor);
+    cursor: pointer;
+}
+
+.hotels-container{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space3);
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.hotels-container i{
+    font-size: var(--fontSize-large);
+    color: var(--darkSecondaryColor);
+}
+
+.hotels-container p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-medium);
+    color: var(--darkPrimaryColor);
+    cursor: pointer;
+}
+
+.booking-destinations-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: var(--space3);
+    padding: var(--space3) var(--space4);
+    border-radius: var(--borderRadius-large);
+    background-color: var(--neutralColor);
+}
+
+.departing-from, .time, .travelers{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space2);
+    border-left: solid 1px var(--borderColor);
+    padding-left: var(--space3);
+}
+
+.destination{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space2);
+}
+
+.destination p, .departing-from p, .time p, .travelers p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-small);
+    font-weight: var(--fontWeight-bold);
+    color: var(--darkPrimaryColor);
+    text-transform: uppercase;
+    letter-spacing: var(--letterSpacing-xl);
+}   
+
+.destination h2, .departing-from h2, .time h2, .travelers h2{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-semiBold);
+    color: var(--headingTextColor);
+    cursor: pointer;
+}
+
+.rooms-guests{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space3);
+}
+
+.btn-search{
+    padding: var(--space3) var(--space3);
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-medium);
+    font-weight: var(--fontWeight-medium);
+    color: var(--onPrimaryButtonColor);
+    background-color: var(--primaryButtonColor);
+    border: none;
+    border-radius: var(--borderRadius-full);
+    cursor: pointer;
+}
+
+.hero-section-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    row-gap: var(--space5);
+    padding: var(--space5) var(--space10);
+}
+
+.hero-section{
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: start;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space6);
+}
+
+.left-hero-section{
+    width: 45%;
+    height: auto;
+}
+
+.left-hero-section img{
+    width: 600px;
+    height: 730px;
+    border-radius: var(--borderRadius-medium);
+}
+
+.book-now{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-medium);
+    font-weight: var(--fontWeight-bold);
+    color: var(--secondaryColor);
+    text-transform: uppercase;
+    letter-spacing: var(--letterSpacing-xl);
+}
+
+.right-hero-section h1{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-heading);
+    font-weight: var(--fontWeight-bold);
+    color: var(--headingTextColor);
+    line-height: var(--lineHeight-big);
+    letter-spacing: var(--letterSpacing-normal);
+    overflow-wrap: break-word;
+}
+
+.right-hero-section{
+    width: 45%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space4);
+}
+
+.right-hero-section-description{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space3);
+}
+
+.right-hero-section-description h1{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-heading);
+    font-weight: var(--fontWeight-bold);
+    color: var(--headingTextColor);
+    line-height: var(--lineHeight-xlarge);
+    letter-spacing: var(--letterSpacing-normal);
+}
+
+.right-hero-section-description p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-light);
+    color: var(--bodyTextColor);
+    line-height: var(--lineHeight-large);
+    letter-spacing: var(--letterSpacing-large);
+}
+
+.buttons{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--space4);
+}
+
+.btn-primary{
+    padding: var(--space3) var(--space6);
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-medium);
+    font-weight: var(--fontWeight-semiBold);
+    color: var(--onPrimaryButtonColor);
+    background-color: var(--primaryButtonColor);
+    border: none;
+    border-radius: var(--borderRadius-medium);
+    cursor: pointer;
+}
+
+.btn-secondary{
+    padding: var(--space3) var(--space6);
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-medium);
+    font-weight: var(--fontWeight-semiBold);
+    color: var(--darkPrimaryColor);
+    border: solid 2px var(--darkPrimaryColor);
+    cursor: pointer;
+    border-radius: var(--borderRadius-medium);
+    background-color: transparent;
+}
+
+.top-destinations-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    row-gap: var(--space5);
+    padding: var(--space6) var(--space10);
+    background-color: var(--surfaceColor);
+}
+
+.explore-top-destinations{
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space2);
+}
+
+.explore-top-destinations h2{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-xxl);
+    font-weight: var(--fontWeight-semiBold);
+    color: var(--headingTextColor);
+    letter-spacing: var(--letterSpacing-normal);
+    line-height: var(--lineHeight-large);
+}
+
+.top-destinations-description-icons{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-destinations-description p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-light);
+    color: var(--bodyTextColor);
+    line-height: var(--lineHeight-large);
+    letter-spacing: var(--letterSpacing-large);
+}
+
+.directions-icons{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space3);
+}
+
+.directions-icons i{
+    font-size: var(--fontSize-xl);
+    color: var(--bodyTextColor);
+    cursor: pointer;
+}
+
+.top-destinations-images{ 
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    column-gap: var(--space5);
+}
+
+.destination-card{
+    width: 23%;
+    height: 100;
+    border-radius: var(--borderRadius-medium);
+    cursor: pointer;
+}
+
+.destination-card img{
+    width: 100%;
+    height: 280px;
+    border-top-left-radius: var(--borderRadius-medium);
+    border-top-right-radius: var(--borderRadius-medium);
+}
+
+.image-description{
+    width: 100%;
+    height: auto;
+    padding: var(--space3);
+    background-color: #ffffff;
+    border-bottom-left-radius: var(--borderRadius-medium);
+    border-bottom-right-radius: var(--borderRadius-medium);
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space2);
+}
+
+.image-description h3{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-semiBold);
+    color: var(--headingTextColor);
+    letter-spacing: var(--letterSpacing-normal);
+    line-height: var(--lineHeight-medium);
+}
+
+.image-description p, .ratings p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-light);
+    color: var(--bodyTextColor);
+    letter-spacing: var(--letterSpacing-normal);
+    line-height: var(--lineHeight-medium);
+}
+
+.ratings{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+}
+
+.ratings i{
+    font-size: var(--fontSize-small);
+    color: #f5a623;
+    margin-right: var(--space1);
+}
+
+.price-booking{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-booking{
+    padding: var(--space2) var(--space4);
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-medium);
+    font-weight: var(--fontWeight-semiBold);
+    color: var(--onPrimaryButtonColor);
+    background-color: var(--primaryButtonColor);
+    border: none;
+    border-radius: var(--borderRadius-medium);
+    cursor: pointer;
+}
+
+.gallery-container{
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space6);
+    padding: var(--space6) var(--space10);
+}   
+
+.left-gallery-container{
+    width: 35%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space3);
+}
+
+.right-gallery-container{
+    width: 65%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space3);
+}
+
+.left-gallery, .right-gallery{
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space3);
+}
+
+.left-gallery img, .right-gallery img{
+    width: 100%;
+    height: 240px;
+    border-radius: var(--borderRadius-medium);
+}
+
+.right-gallery-container h2{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-xxl);
+    font-weight: var(--fontWeight-semiBold);
+    color: var(--headingTextColor);
+    letter-spacing: var(--letterSpacing-normal);
+    line-height: var(--lineHeight-large);
+}
+
+.right-gallery-container p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-light);
+    color: var(--bodyTextColor);
+    line-height: var(--lineHeight-large);
+    letter-spacing: var(--letterSpacing-large);
+}
+
+.subscription-container{
+    width: 100%;
+    height: auto;
+    padding: var(--space5) var(--space10);
+    background-color: var(--surfaceColor);
+}
+
+.subscription{ 
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    column-gap: var(--space3);
+}
+
+.subscription-container-icon-description{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--space4);
+}
+
+.subscription-container-icon-description i{
+    font-size: var(--fontSize-xxl);
+    color: var(--darkPrimaryColor);
+}
+
+.subscription-container-description{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space4);
+}
+
+.subscription-container-description h2{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-xxl);
+    font-weight: var(--fontWeight-semiBold);
+    color: var(--headingTextColor);
+    letter-spacing: var(--letterSpacing-normal);
+    line-height: var(--lineHeight-large);
+}
+
+.subscription-container-description p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-light);
+    color: var(--bodyTextColor);
+    line-height: var(--lineHeight-large);
+    letter-spacing: var(--letterSpacing-large);
+}
+
+.subscription-form{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: var(--space4);
+}
+
+input{
+    padding: var(--space3) var(--space6) var(--space3) var(--space3);
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-medium);
+    font-weight: var(--fontWeight-regular);
+    color: var(--textColor);
+    border: solid 1px var(--borderColor);
+    border-radius: var(--borderRadius-medium);
+    outline: none;
+}
+
+.footer-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    background-color: var(--darkPrimaryColor);
+    padding: var(--space6) var(--space13);
+}
+
+.footer-content{
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: var(--space4);
+}
+
+.left-footer, .middle-footer, .right-footer{
+    width: 23%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space3);
+}
+
+.left-footer h4, .middle-footer h4, .right-footer h4, .social-media-icons h4{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-medium);
+    color: var(--neutralColor);
+}
+
+.left-footer p, .middle-footer p, .right-footer p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-light);
+    color: var(--neutralColor);
+    line-height: var(--lineHeight-large);
+    letter-spacing: var(--letterSpacing-large);
+}
+
+.social-media-icons{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space3);
+}
+
+.social-media-icons i{
+    font-size: var(--fontSize-large);
+    color: var(--neutralColor);
+    margin-right: var(--space3);
+    cursor: pointer;
+}
+
+.footer-bottom{
+    width: 80%;
+    height: auto;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.footer-bottom-text{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding: var(--space4) 0;
+    border-top: var(--borderColor) solid 1px;
+}
+
+.footer-bottom-text p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    font-weight: var(--fontWeight-light);
+    color: var(--neutralColor);
+    line-height: var(--lineHeight-large);
+    letter-spacing: var(--letterSpacing-large);
+    cursor: pointer;
+}
+
+.why-travel-agency-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    row-gap: var(--space5);
+    padding: 0  var(--space13) var(--space6) var(--space13);
+}
+
+.why-travel-agency{
+    width: 80%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    row-gap: var(--space5);
+}
+
+.why-travel-agency h2{
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-xxl);
+    font-weight: var(--fontWeight-semiBold);
+    color: var(--darkPrimaryColor);
+}
+
+.reasons-container{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    column-gap: var(--space3);
+}
+
+.reason-trust, .reason-destination, .reason-support, .reason-price{
+    width: 20%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    row-gap: var(--space4);
+}
+
+.reason-text-trust, .reason-text-destination, .reason-text-support, .reason-text-price{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    row-gap: var(--space2);
+}
+
+.reason-trust i{
+    font-size: var(--fontSize-xxl);
+    margin-right: var(--space3);
+    color:rgb(0, 0, 255);
+    cursor: pointer;
+}
+
+.reason-text-trust h3{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-medium);
+    font-weight: var(--fontWeight-semiBold);
+    color:rgb(0, 0, 255);
+}
+
+.reason-destination i{
+    font-size: var(--fontSize-xxl);
+    margin-right: var(--space3);
+    cursor: pointer;
+    color: rgb(0, 182, 122);
+}
+
+.reason-text-destination h3{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-medium);
+    font-weight: var(--fontWeight-semiBold);
+    color: rgb(0, 182, 122);
+}
+
+.reason-support i{
+    font-size: var(--fontSize-xxl);
+    margin-right: var(--space3);
+    cursor: pointer;
+    color: #e7247a;
+}
+
+.reason-text-support h3{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-medium);
+    font-weight: var(--fontWeight-semiBold);
+    color: #e7247a;
+}
+
+.reason-price i{
+    font-size: var(--fontSize-xxl);
+    margin-right: var(--space3);
+    cursor: pointer;
+    color: #ffd43b;
+}
+
+.reason-text-price h3{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-medium);
+    font-weight: var(--fontWeight-semiBold);
+    color: #ffd43b;
+}
+
+.reason-text-trust, .reason-text-destination, .reason-text-support, .reason-text-price p{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-large);
+    color: var(--bodyTextColor);
+    line-height: var(--lineHeight-large);
+}
